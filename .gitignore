@@ -1,0 +1,26 @@
+# Build files
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.a
+*.so
+
+# User data
+auth.dat
+progress.dat
+tasks.dat
+selected.dat
+transaction.flag
+*.bak
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/

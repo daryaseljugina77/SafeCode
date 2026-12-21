@@ -1,0 +1,11 @@
+.git
+build
+*.o
+main
+*.dat
+*.dat.bak
+*.tmp
+transaction.flag
+service_test_data
+transaction_test_data
+auth_service_test_data
